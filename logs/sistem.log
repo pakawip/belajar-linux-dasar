@@ -1,0 +1,18 @@
+==LAPORAN SISTEM==
+Kam 17 Des 2026 01:49:17  WIB
+10.0.2.15 192.168.56.101 fd17:625c:f037:2:c5af:6503:fbd4:67c0 fd17:625c:f037:2:b323:24b:1b63:65f4 
+Mem:           3,8Gi       976Mi       1,5Gi        38Mi       1,4Gi       2,6Gi
+/dev/sda3        24G   13G   11G  54% /
+
+==LAPORAN SISTEM==
+Kam 17 Des 2026 01:49:22  WIB
+10.0.2.15 192.168.56.101 fd17:625c:f037:2:c5af:6503:fbd4:67c0 fd17:625c:f037:2:b323:24b:1b63:65f4 
+Mem:           3,8Gi       976Mi       1,5Gi        38Mi       1,4Gi       2,6Gi
+/dev/sda3        24G   13G   11G  54% /
+
+==LAPORAN SISTEM==
+Kam 17 Des 2026 02:06:41  WIB
+10.0.2.15 192.168.56.101 fd17:625c:f037:2:c5af:6503:fbd4:67c0 fd17:625c:f037:2:b323:24b:1b63:65f4 
+Mem:           3,8Gi       975Mi       1,5Gi        38Mi       1,4Gi       2,6Gi
+/dev/sda3        24G   13G   11G  54% /
+
